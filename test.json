@@ -1,12 +1,12 @@
 {
-  "version": "0.4.1",
-  "notes": "- New purchase: the payment date follows the order date until you change it.\n- New item, opened from a purchase, already has the name and supplier you typed.\n- Inventory has a new category, Tools and Equipment.\n- Expenses: record what the business spends besides stock, with categories, receipts and a business share. Things on a purchase that are not stock appear there by themselves.\n- Subscriptions: see what they cost a month, get a reminder before they renew, and confirm each renewal once.\n- Production: add your printer and record prints. Filament leaves your stock, and good parts go in at their real cost. Failed parts are counted too.\n- Calculator: a quick quote with your own rates, and the full cost of a product with your time, printer wear and overhead.\n- The dashboard shows reminders, and Expenses shows totals by month and year.",
-  "pub_date": "2026-12-31T14:17:43.127Z",
-  "commit": "cae13f11fe7965bf69f1991b916ffc1a5ddba69d",
+  "version": "0.4.2",
+  "notes": "- Notices are links now. When something is missing, such as \"Some stock has no cost yet\", click it to go where you fix it.\n- Inventory can show only the items without a cost, and Purchases only the ones with a missing price.\n- An item that is low or out of stock has a Buy more link, which starts a purchase of it.\n- New purchase: the payment date follows the order date until you change it.\n- New item, opened from a purchase, already has the name and supplier you typed.\n- Inventory has a new category, Tools and Equipment.\n- Expenses: record what the business spends besides stock, with categories, receipts and a business share. Things on a purchase that are not stock appear there by themselves.\n- Subscriptions: see what they cost a month, get a reminder before they renew, and confirm each renewal once.\n- Production: add your printer and record prints. Filament leaves your stock, and good parts go in at their real cost. Failed parts are counted too.\n- Calculator: a quick quote with your own rates, and the full cost of a product with your time, printer wear and overhead.\n- The dashboard shows reminders, and Expenses shows totals by month and year.",
+  "pub_date": "2026-12-31T15:59:42.983Z",
+  "commit": "65e708d8215404ae38a7cd749aeb3210d0cffee9",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkZya3FLSE5IRGloYWNhblNydzljeUVKMnlaZjIvdDAwcTJ2eWN5SFNJOGxMNDJIYzJGL25VajVEVkJzNGFkenAzUGhzRzJ3dUgvdXBGeWxQT3ErR1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzI2NjYzCWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjQuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjEKSk1RT00vWkZaVUlBQkhldnQ4dUVBbFcwTzh3MU9OVy9ZWnFNZ2tlZ1ZGVENpTS9UOXB0KzlYZGxHZ2tmaEJvVnpyRnNPNG5jSGdKMDJTQ00yT2RxQkE9PQo=",
-      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.4.1/3D-Print-Manager_0.4.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkluRFpsN2VGUlNYUVgrWlhxZk40c2d4OTN2cGhNQng5eFdEd0RsL1VubEhYRzNrTm1IM3NLY0NjM05VdWNDTE9uWHFUTEJvYTZqZlgwMlJoS0k0QkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMyNzgyCWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjQuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjIKbnVOTEMyR1RQUktjcnV5UmFHN0RIUXVQcnlsWmY5aytaRTcxOGhGN0RrZlQwZzdRZXAwRnJVQTNFc1cyNVJuVnpLbFNodUJXUURQaFR5SGg1L0hwQVE9PQo=",
+      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.4.2/3D-Print-Manager_0.4.2_x64-setup.exe"
     }
   }
 }
