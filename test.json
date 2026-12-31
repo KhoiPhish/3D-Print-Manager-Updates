@@ -1,12 +1,12 @@
 {
-  "version": "0.2.3",
-  "notes": "- A trial version for the first update inside the app. Nothing else has changed.",
-  "pub_date": "2026-12-31T05:15:55.277Z",
-  "commit": "16bdc6c5834d541db57dcbe83bdae515e56634ba",
+  "version": "0.3.0",
+  "notes": "- Purchases: enter one order with everything on the receipt, even things that are not stock.\n- Shipping, tax and coupons are shared for you, so every batch shows what it really cost.\n- Receive an order in several deliveries. Track each spool separately if you like.\n- Attach receipts and invoices as PDF or pictures. They are part of every backup.\n- Record returns, free replacements, refunds and items that never came.\n- Each item shows what you paid over time and which supplier is cheapest.\n- When you use stock, the app shows which batches it takes and what they cost. You can choose others.\n- The suppliers you typed on items are now a list you can manage.\n- You can correct the cost of stock you added without an order.",
+  "pub_date": "2026-12-31T12:07:34.093Z",
+  "commit": "82bab09a67457642707754beac374d37b41e76ea",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTk5vendybHJVUFRIeDlSTVF6Z3grTTRQVmdHR1M1N2YwZDBTSXVtVGRmYzM1MzdqSFlCNTlrbWFOVC9Ua2RSSnBLN2RoNnY4eGtkdkNDZWxtRkRmOGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk0MTU1CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjIuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMKdUpQZnFnK1llVHo4K2VzZ1daQ0hiZXpGKzVhUUVHK204NzFScWNPTExqQkVjRjE2ZE1hM29VblVKWHFQY0RXSm1NR3pmZWpjUS9nU2tLaU9pcGlRRFE9PQo=",
-      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.2.3/3D-Print-Manager_0.2.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkRhVUdWVjMycHdRY3cvdkc1bkZ0U2VnWUhmeFJSOEpEb09NUTQ5Z1V2cDdodHJaVnI0VmZSM2lhL0RGTWkyTk00RXpWaFpoVjh2NmdXWmUrZUhSY2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE4ODU0CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKa1FjREhMc1Q5WEoxbjNXWTNuMStqeVE2d1dialplSjd6ZE1TVURZRlJncENVMTNBSktRenJYOHh3QnJVbExpbDAyVGZQZkNxblJDTEZhanpqZHdNQmc9PQo=",
+      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.3.0/3D-Print-Manager_0.3.0_x64-setup.exe"
     }
   }
 }
