@@ -1,12 +1,12 @@
 {
-  "version": "0.4.0",
-  "notes": "- Expenses: record what the business spends besides stock, with categories, receipts and a business share. Things on a purchase that are not stock appear there by themselves.\n- Subscriptions: see what they cost a month, get a reminder before they renew, and confirm each renewal once.\n- Production: add your printer and record prints. Filament leaves your stock, and good parts go in at their real cost. Failed parts are counted too.\n- Calculator: a quick quote with your own rates, and the full cost of a product with your time, printer wear and overhead.\n- The dashboard shows reminders, and Expenses shows totals by month and year.",
-  "pub_date": "2026-12-31T13:51:58.929Z",
-  "commit": "27707bdf64f5ee676c64254d23ea23a7ffb65bae",
+  "version": "0.4.1",
+  "notes": "- New purchase: the payment date follows the order date until you change it.\n- New item, opened from a purchase, already has the name and supplier you typed.\n- Inventory has a new category, Tools and Equipment.\n- Expenses: record what the business spends besides stock, with categories, receipts and a business share. Things on a purchase that are not stock appear there by themselves.\n- Subscriptions: see what they cost a month, get a reminder before they renew, and confirm each renewal once.\n- Production: add your printer and record prints. Filament leaves your stock, and good parts go in at their real cost. Failed parts are counted too.\n- Calculator: a quick quote with your own rates, and the full cost of a product with your time, printer wear and overhead.\n- The dashboard shows reminders, and Expenses shows totals by month and year.",
+  "pub_date": "2026-12-31T14:17:43.127Z",
+  "commit": "cae13f11fe7965bf69f1991b916ffc1a5ddba69d",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTlBMTlBjTW9UYWMyc3U5VUFSejNGdnZmSXpidlVCT2pTN3lnQUw3RFl4TGhET09TMkl4MzZCMHhJQWpjUWgvOVFEQUdmUVZGZVpQREQ0WUcyOGR2TGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzI1MTE4CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKcUt6N0l5MzdvZFhadytVZGVIQTZ6TGxDa2JEbWZZZm5NRkw1Mm1vTzFoSnpiOFI5Z1R3WnR0UnhRazRLcXd4QjBYWUw1d3ZnTU5Hd2wzdjRib0ttQ3c9PQo=",
-      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.4.0/3D-Print-Manager_0.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkZya3FLSE5IRGloYWNhblNydzljeUVKMnlaZjIvdDAwcTJ2eWN5SFNJOGxMNDJIYzJGL25VajVEVkJzNGFkenAzUGhzRzJ3dUgvdXBGeWxQT3ErR1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzI2NjYzCWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjQuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjEKSk1RT00vWkZaVUlBQkhldnQ4dUVBbFcwTzh3MU9OVy9ZWnFNZ2tlZ1ZGVENpTS9UOXB0KzlYZGxHZ2tmaEJvVnpyRnNPNG5jSGdKMDJTQ00yT2RxQkE9PQo=",
+      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.4.1/3D-Print-Manager_0.4.1_x64-setup.exe"
     }
   }
 }
