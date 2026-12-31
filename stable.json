@@ -1,4 +1,12 @@
 {
-  "version": "0.0.0",
-  "platforms": {}
+  "version": "0.2.3",
+  "notes": "- A trial version for the first update inside the app. Nothing else has changed.",
+  "pub_date": "2026-12-31T05:15:55.277Z",
+  "commit": "16bdc6c5834d541db57dcbe83bdae515e56634ba",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTk5vendybHJVUFRIeDlSTVF6Z3grTTRQVmdHR1M1N2YwZDBTSXVtVGRmYzM1MzdqSFlCNTlrbWFOVC9Ua2RSSnBLN2RoNnY4eGtkdkNDZWxtRkRmOGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk0MTU1CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjIuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMKdUpQZnFnK1llVHo4K2VzZ1daQ0hiZXpGKzVhUUVHK204NzFScWNPTExqQkVjRjE2ZE1hM29VblVKWHFQY0RXSm1NR3pmZWpjUS9nU2tLaU9pcGlRRFE9PQo=",
+      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.2.3/3D-Print-Manager_0.2.3_x64-setup.exe"
+    }
+  }
 }
