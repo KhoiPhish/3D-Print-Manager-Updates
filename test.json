@@ -1,12 +1,12 @@
 {
-  "version": "0.3.0",
-  "notes": "- Purchases: enter one order with everything on the receipt, even things that are not stock.\n- Shipping, tax and coupons are shared for you, so every batch shows what it really cost.\n- Receive an order in several deliveries. Track each spool separately if you like.\n- Attach receipts and invoices as PDF or pictures. They are part of every backup.\n- Record returns, free replacements, refunds and items that never came.\n- Each item shows what you paid over time and which supplier is cheapest.\n- When you use stock, the app shows which batches it takes and what they cost. You can choose others.\n- The suppliers you typed on items are now a list you can manage.\n- You can correct the cost of stock you added without an order.",
-  "pub_date": "2026-12-31T12:07:34.093Z",
-  "commit": "82bab09a67457642707754beac374d37b41e76ea",
+  "version": "0.3.1",
+  "notes": "- New purchase: it is clearer that item prices go in without shipping, tax and coupons. The app points it out when the grand total was typed as an item price.\n- Import taxes have a place, together with sales tax.\n- \"I already have these items\" takes you straight to receiving, for older purchases.\n- New item keeps the name you already typed.\n- Things you buy are called purchases everywhere. Orders will be what your customers buy.",
+  "pub_date": "2026-12-31T12:58:27.791Z",
+  "commit": "cbb4d3132a2ce246b667f4ceccee3c7bbce1630b",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkRhVUdWVjMycHdRY3cvdkc1bkZ0U2VnWUhmeFJSOEpEb09NUTQ5Z1V2cDdodHJaVnI0VmZSM2lhL0RGTWkyTk00RXpWaFpoVjh2NmdXWmUrZUhSY2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE4ODU0CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKa1FjREhMc1Q5WEoxbjNXWTNuMStqeVE2d1dialplSjd6ZE1TVURZRlJncENVMTNBSktRenJYOHh3QnJVbExpbDAyVGZQZkNxblJDTEZhanpqZHdNQmc9PQo=",
-      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.3.0/3D-Print-Manager_0.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTk1lUjBBNTdXalAxdlVkaEZycFFZM1RNZ0NaZ1Z1Rnc3U1VqMDljYVJmUHo2cWFPdGlvUERiRDAwRGpySThHUkRQeUVld3BlSkcxRDFPQmVKSmxhQ2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIxOTA3CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjEKSmM5c2lkRGFSc3FmZ2s2U0FkQmdWYUVqZi9SY2VaUXBwYjArSUZIaTdEOTBzcTF0OGVNT3J0WUsvbmJxbEZvQUlhTis2Y2F5Z2ZmcWFwVnpWYmFjQmc9PQo=",
+      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.3.1/3D-Print-Manager_0.3.1_x64-setup.exe"
     }
   }
 }
