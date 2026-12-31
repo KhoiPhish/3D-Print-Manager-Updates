@@ -1,12 +1,12 @@
 {
-  "version": "0.2.2",
-  "notes": "- The app can now update itself. It looks for a new version when it starts, shows what is new, and installs it only when you select Update & Restart.\n- Your data is backed up before every update.\n- Settings has a \"Check for updates\" button and a choice to be offered test versions.",
-  "pub_date": "2026-12-31T04:37:03.005Z",
-  "commit": "282aa17a33ad6a677a87af543e6a7b182fd1a2da",
+  "version": "0.2.3",
+  "notes": "- A trial version for the first update inside the app. Nothing else has changed.",
+  "pub_date": "2026-12-31T05:15:55.277Z",
+  "commit": "16bdc6c5834d541db57dcbe83bdae515e56634ba",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkpCQkNJdkZFY0pWZ2p1M2o1cVhTakUxYjhnSVNZZVZKcHFrYW9KUTUrTzR2ZTNoMVF5S3B3VkNhTHZUeno4czFFL3F2MGI3bUUwYWQzejhpZnZxa2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkxODIyCWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIKQlZFZTEwQkVBMnh4RFB3bUZTYXpqK3pyZndEbmpZVjNSekwwcXM1TXU0L0VyS05Gd2piRjZmeVZMNE1rbmlseDh1K1BGMVVyVXdocldxN0h0QmZhQmc9PQo=",
-      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.2.2/3D-Print-Manager_0.2.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTk5vendybHJVUFRIeDlSTVF6Z3grTTRQVmdHR1M1N2YwZDBTSXVtVGRmYzM1MzdqSFlCNTlrbWFOVC9Ua2RSSnBLN2RoNnY4eGtkdkNDZWxtRkRmOGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk0MTU1CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjIuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMKdUpQZnFnK1llVHo4K2VzZ1daQ0hiZXpGKzVhUUVHK204NzFScWNPTExqQkVjRjE2ZE1hM29VblVKWHFQY0RXSm1NR3pmZWpjUS9nU2tLaU9pcGlRRFE9PQo=",
+      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.2.3/3D-Print-Manager_0.2.3_x64-setup.exe"
     }
   }
 }
