@@ -1,12 +1,12 @@
 {
-  "version": "0.10.0",
-  "notes": "- New and optional: connect your Etsy shop in Settings. Everything works the same without it, and then nothing about Etsy is shown in Sales.\n- New Etsy orders wait under Sales, Etsy until you add them. Only then do they hold items in your stock, and the items leave it when you press \"Send items\", as with any other order.\n- An Etsy item with the same SKU is matched for you. For others you choose the item once, and the app remembers it, also for sets of several.\n- No order, payment or fee can come in twice. If you typed an order in already, the app asks whether it is the same one.\n- Payments, refunds and the fees that Etsy reports go to the right order, so its profit is the real one. Fees that belong to no order are listed separately.\n- If Etsy says that an order was canceled, sent or refunded, the order shows it with a link to record it. The app never does that by itself.\n- The app can only read your shop. You sign in on Etsy's own page, and Windows keeps the keys encrypted, never in the database or a backup.\n- Disconnecting keeps every order and payment.\n- Not tried with a real Etsy shop yet. Please tell me if something looks different from Etsy.\n- Everything you already have stays as it is. A backup is made before the update.",
-  "pub_date": "2027-01-01T10:52:47.563Z",
-  "commit": "321d3521fcd22a7b33729cbad85dc43dd7153ef8",
+  "version": "0.11.0",
+  "notes": "- Etsy stays optional and off. Nothing changes for you unless you connect a shop in Settings. Direct sales, invoices and everything else work without it.\n- New for a connected shop: choose in Settings how orders come in. By default you review and add each one. If you prefer, clear orders are added automatically.\n- Clear means paid, and every item is a product the app knows for sure. Stock is held for them. Anything unsure waits for you. Nothing is ever sent or taken out of stock automatically.\n- A refund on Etsy is now only shown, and recorded when you click. The same was already true for shipments and cancellations.\n- The Etsy page shows gross sales, discounts, shipping, refunds, fees and net proceeds separately, with sales tax kept apart.\n- Connecting, orders, fees and refunds were tested with a made-up shop only. No real Etsy shop has been tried.\n- Everything you already have stays as it is. A backup is made before the update.",
+  "pub_date": "2027-01-01T11:47:11.013Z",
+  "commit": "926cab210b84e5a68d08e16fbd99416f576886e1",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTks2MS9zUVJ1KzhRdDhZRlE5aUVCWmZKbElXRkVMZEkxcXYrOVB3RlhoTnBtQ1k4U0p0NGtKYW5RZ2Jad0xxV0p4bnFOaHZFdi9KL3U4ejBsVHBSUUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAwNzY3CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjEwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAuMAprdDhsNG54MHlFTW9NdFJ2UWN2UUU5bkJ0TlNjVDZOdit4UTJtY09iMVpKb2dYaXQ2UE02UWZQRzJvNk9sbkdTdlB4UUw0d2lpS0NHa1dSWjhyYkpCUT09Cg==",
-      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.10.0/3D-Print-Manager_0.10.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkY3VzE3ZytuYUZQN0tNeFZQK1duT0E3MHFoT0ZHRHVvcWNMZDR5aFJFOFFkeEwvdUdMYW0rN1RGMmhJcUtMMXREWUFrejY4Z0JFdVR1MktnRUI0K3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA0MDMwCWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjExLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuMApQQWg0VEg4enJ4MjlUaW1SNEZPM3UyS1dqVWlZQ2JRRXU4clhHK1ZTdncvdFErbnZ3czJwcTA2bUc4d3drUWEzd2MxVkNTUkRUakVGaGY4eTloV1lBQT09Cg==",
+      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.11.0/3D-Print-Manager_0.11.0_x64-setup.exe"
     }
   }
 }
