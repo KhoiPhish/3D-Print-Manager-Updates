@@ -1,12 +1,12 @@
 {
-  "version": "0.6.0",
-  "notes": "- Labels: print a label for any item, purchase batch, drawer or shelf. Each has its own permanent code, so renaming something or changing its SKU never breaks an old label.\n- Print straight from the app to a label printer with a Windows driver, such as the Nelko PM220. Choose it once on the new Labels page, and use the test label to correct the position.\n- No printer at hand? Save the same labels as a PDF with one page for each label, or as PNG pictures.\n- Four layouts to start with, QR and barcode, for 40 × 30 and 50 × 30 mm. Change, copy or add layouts: size, code, lines, text size and order, with a live preview.\n- When stock or a purchase arrives, choose \"Print labels next\". The code can lead to that batch, with its date and cost, or to the item.\n- Print many items and locations at once, or print an earlier set again.\n- Find a label: type its code, a SKU you use now or used before, or a location code.\n- The form for a new product now says that its parts come next.",
-  "pub_date": "2026-12-31T21:48:36.398Z",
-  "commit": "5ff64e1da83f08b74daee56bc7219091d1dee6dc",
+  "version": "0.6.1",
+  "notes": "- New labels start with text and a barcode: the name, the SKU, and a barcode with its code below. There is one for 40 × 30 mm and one for 50 × 30 mm labels. The QR layouts are still there.\n- Labels: print a label for any item, purchase batch, drawer or shelf. Each has its own permanent code, so renaming something or changing its SKU never breaks an old label.\n- Print straight from the app to a label printer with a Windows driver, such as the Nelko PM220. Choose it once on the new Labels page, and use the test label to correct the position.\n- No printer at hand? Save the same labels as a PDF with one page for each label, or as PNG pictures.\n- Four layouts to start with, QR and barcode, for 40 × 30 and 50 × 30 mm. Change, copy or add layouts: size, code, lines, text size and order, with a live preview.\n- When stock or a purchase arrives, choose \"Print labels next\". The code can lead to that batch, with its date and cost, or to the item.\n- Print many items and locations at once, or print an earlier set again.\n- Find a label: type its code, a SKU you use now or used before, or a location code.\n- The form for a new product now says that its parts come next.",
+  "pub_date": "2027-01-01T02:23:05.467Z",
+  "commit": "192e55c6a7a31aec1d7f6c0eef895a29844fcb53",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTk1ZWlB5a1d0NVZQc1hJNTV2KzVPdjdZaTRhNmhBOFBPUHMwOVRZL3V6WEc4b09PdG5PWjhnQnVxSWFCQytBUmtwdisxUkIwYjZsUnVVM0tQaEVSR0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzUzNzE2CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjAKdnlEdC9MdldVK3RRYm1paXNHTTJ5Y2NINGNSeGlCV3pud0hDYmQ2eFBiQ0JSSkpPL09OblNkL21SckNaK2IzbUliZkhBR01QN08wQjlXT3J0MW5JRHc9PQo=",
-      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.6.0/3D-Print-Manager_0.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTk9NNnFoR3FIaityQzROSVVwdGF2VHViVE1NUFdLZk9HWG85VGQ5aTd2ZHdtalFZeWQzakhQWFp4NDJwK1l1RnNTdS8wNUVoa0RYYnR3MEc5bDFKd0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzcwMTg1CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjYuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjEKbXVJTVB1cytrSDFETzRwVjBESklJUG5Kem9DRStsTjJ3cUNXekt6bEcvRDlPdzR5aXJURjNHODlHNS94cnNuTXo1L0pvL2ZOVTByT2FlU01oWFkzQkE9PQo=",
+      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.6.1/3D-Print-Manager_0.6.1_x64-setup.exe"
     }
   }
 }
