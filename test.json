@@ -1,12 +1,12 @@
 {
-  "version": "0.8.0",
-  "notes": "- Record prints from a sliced Bambu Studio file. On Production, press \"From a sliced file\": the app fills in the time, filament, parts and printer for each plate. You can change everything before you save.\n- Prints can be finished, partly good, failed or canceled. For a stopped print, type the layer or percent, and the app estimates the time and filament used so far.\n- Record which part of the filament was waste, and whether you weighed it or it is an estimate.\n- One print can hold several kinds of parts. Each gets its fair share of the cost.\n- Link a print to a product or a build. The build then uses the print's filament and does not take it from stock a second time.\n- The app tells you when you already recorded a plate, and asks if you printed it again.\n- \"Correct it\" replaces a wrong print in one step.\n- Recording by hand works as before, with the same choices.\n- No connection to your printer or a Bambu account. The app only reads the file you choose.",
-  "pub_date": "2027-01-01T07:02:07.363Z",
-  "commit": "9f369e8d22f6395bd406831e5192da15cdac06ed",
+  "version": "0.9.0",
+  "notes": "- Sell from the new Sales page: at a fair, by message or anywhere else. No Etsy or other account is needed.\n- An order holds its items in your stock. They leave it when you press \"Send items\", once.\n- If something is missing, the order says so and leads to building, printing or buying it. What you build for an order is held for it.\n- Record payments, refunds, selling fees and things that came back, into stock or not.\n- Create PDF invoices with your own logo, color and text. Fill in Sales, Business details first.\n- See the real profit of each order and month, from what the items really cost you. Sales tax is kept apart.\n- Customers are remembered with their address for the next order.\n- In the inventory list, click a category to change it, or press the new edit button. The buttons say at once what they do.\n- Everything you already have stays as it is. A backup is made before the update.",
+  "pub_date": "2027-01-01T08:41:08.949Z",
+  "commit": "218f4d2120d1962af842d3b8455a3f61972863bf",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkNjRDE2T1R2NFk5bDBVZnhnV1psRTRyd3VBSGcxMnFDNWhkaGoyZUtYMXBNa290R1h5M3llRHJuVyt1MXgrTmM4MTFxaHVqdzY0ZER0RG52YWpOQ2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg2OTI3CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44LjAKYW0wWlh2T01HdG9IWEJZeGM5Z3k1M0tSbnovU09VK3VvaFhyZnVyd0Jxak9XdHRNSlUxUUwwSFRzRWZudSszRXhUcERFeTNZWENWaHI0Y0x1K0pyQnc9PQo=",
-      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.8.0/3D-Print-Manager_0.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkhHMzJyaVZ6dGV1c3ZneU41NjhmS0FZa01uV1V6c2ZKRGY5VEQxemwvYTJNY2Q4QnZha1lLWnN2Wmcvd0ZIVTdKOHoyYUZCc0JydXFaWGxkK3pwZkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkyODY4CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjAKYnkvcnYwZWxjcmk1bmg5ZkxzanRlQ0EyU01RYzNlL20waGM0eStOMGNSQXY3b1NmOTdJMTlGbUQyNHRYWW11ZERWWm9jSUtvT0xVQ0hCRHM5T2xGQkE9PQo=",
+      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.9.0/3D-Print-Manager_0.9.0_x64-setup.exe"
     }
   }
 }
