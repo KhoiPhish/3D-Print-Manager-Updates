@@ -1,12 +1,12 @@
 {
-  "version": "0.12.0",
-  "notes": "- New under Purchases: \"Import emails\". Drop a saved order email, a PDF invoice, a shipping notice or a screenshot there, or paste the text. The app fills in the supplier, order number, date, items, prices, tax, shipping and tracking numbers. You check it before anything is saved.\n- If you already entered the purchase, the import is added to it instead of making a second one. When the app is not sure, it asks you. It never changes what you typed.\n- A shipping email adds its tracking number to the right purchase. When the package arrives, scan or type the number, check the contents, and press Receive. Only then does your stock change, and only once.\n- An import that went to the wrong purchase can be taken back.\n- New \"Export\" button for purchases, expenses, subscriptions and sales, as one Excel file or as CSV files.\n- Everything is read on your PC. Gmail is not connected.\n- It was tested with made-up emails only. Shops write their emails differently, so please look at each import.\n- Everything you already have stays as it is. A backup is made before the update.",
-  "pub_date": "2027-01-01T17:44:53.358Z",
-  "commit": "5952f4611c3adead8c5c7fccaa4bca173c3ed37f",
+  "version": "0.12.1",
+  "notes": "- New on a purchase: \"Turn into an expense\". Choose a category, and the app moves its cost from your stock to your expenses. Supplier, date, price and receipts stay, so nothing has to be typed again.\n- If the purchase has several items, choose which ones are expenses. What already arrived leaves your stock. If some of it was already used, the app says so and changes nothing.\n- The purchase stays in your list, marked as an expense, and its cost is counted only once.\n- From 0.12.0: import saved purchase emails, PDFs, screenshots and shipping notices under Purchases, and export your records to Excel or CSV.",
+  "pub_date": "2027-01-01T18:27:29.003Z",
+  "commit": "17acc83b2c5a7f87d265ed4dc31de07f221f963e",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTk1md1lIOEVZU3FjWENKL1lDc3E5TEE0c3VIdUdSdmRXZzljR1QwN2FtQldNc1FiNXg1ZUl3RlVZbmRWUDlndzQrdzRiTXgyRlZNV1NuV3Y4aWJQTUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI1NDkzCWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjEyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMAppV2hOV2lFR0I0NzZrdkd2WXN2VStJS0hlYk1YWkZpbnQveWo0dnFva2ZwemNwbVc5bER2bUM5MDhaU1hEWmk2ZnUvdHFFRml3MDRHV0hWRWw1ZnNCQT09Cg==",
-      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.12.0/3D-Print-Manager_0.12.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkFQOWl6M1IvR3lpQTdVLzQ3Y3BTdTZWeVZ1bkFkQU8wOE04cVhjVU1ETWFuT3RIWkNzSjAwenlwQjBBc1dJeGVJNko0dUNkSmUzV2IralJGYXJVSWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI4MDQ4CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjEyLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMQp2Z1p2SmE2ZFVoa3N3WXdZc3pHVldja0Z2V08rNjFGRDFUeVR2WlluVDRkVmk4SzIzaFVzRWxvZkZpdGo1eXROTFBIZ2NSVmJ2WGZrcWZaK1ZWNzdBdz09Cg==",
+      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.12.1/3D-Print-Manager_0.12.1_x64-setup.exe"
     }
   }
 }
