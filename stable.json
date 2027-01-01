@@ -1,12 +1,12 @@
 {
-  "version": "0.11.0",
-  "notes": "- Etsy stays optional and off. Nothing changes for you unless you connect a shop in Settings. Direct sales, invoices and everything else work without it.\n- New for a connected shop: choose in Settings how orders come in. By default you review and add each one. If you prefer, clear orders are added automatically.\n- Clear means paid, and every item is a product the app knows for sure. Stock is held for them. Anything unsure waits for you. Nothing is ever sent or taken out of stock automatically.\n- A refund on Etsy is now only shown, and recorded when you click. The same was already true for shipments and cancellations.\n- The Etsy page shows gross sales, discounts, shipping, refunds, fees and net proceeds separately, with sales tax kept apart.\n- Connecting, orders, fees and refunds were tested with a made-up shop only. No real Etsy shop has been tried.\n- Everything you already have stays as it is. A backup is made before the update.",
-  "pub_date": "2027-01-01T11:47:11.013Z",
-  "commit": "926cab210b84e5a68d08e16fbd99416f576886e1",
+  "version": "0.12.1",
+  "notes": "- New on a purchase: \"Turn into an expense\". Choose a category, and the app moves its cost from your stock to your expenses. Supplier, date, price and receipts stay, so nothing has to be typed again.\n- If the purchase has several items, choose which ones are expenses. What already arrived leaves your stock. If some of it was already used, the app says so and changes nothing.\n- The purchase stays in your list, marked as an expense, and its cost is counted only once.\n- From 0.12.0: import saved purchase emails, PDFs, screenshots and shipping notices under Purchases, and export your records to Excel or CSV.",
+  "pub_date": "2027-01-01T18:27:29.003Z",
+  "commit": "17acc83b2c5a7f87d265ed4dc31de07f221f963e",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkY3VzE3ZytuYUZQN0tNeFZQK1duT0E3MHFoT0ZHRHVvcWNMZDR5aFJFOFFkeEwvdUdMYW0rN1RGMmhJcUtMMXREWUFrejY4Z0JFdVR1MktnRUI0K3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA0MDMwCWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjExLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuMApQQWg0VEg4enJ4MjlUaW1SNEZPM3UyS1dqVWlZQ2JRRXU4clhHK1ZTdncvdFErbnZ3czJwcTA2bUc4d3drUWEzd2MxVkNTUkRUakVGaGY4eTloV1lBQT09Cg==",
-      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.11.0/3D-Print-Manager_0.11.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkFQOWl6M1IvR3lpQTdVLzQ3Y3BTdTZWeVZ1bkFkQU8wOE04cVhjVU1ETWFuT3RIWkNzSjAwenlwQjBBc1dJeGVJNko0dUNkSmUzV2IralJGYXJVSWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI4MDQ4CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjEyLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMQp2Z1p2SmE2ZFVoa3N3WXdZc3pHVldja0Z2V08rNjFGRDFUeVR2WlluVDRkVmk4SzIzaFVzRWxvZkZpdGo1eXROTFBIZ2NSVmJ2WGZrcWZaK1ZWNzdBdz09Cg==",
+      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.12.1/3D-Print-Manager_0.12.1_x64-setup.exe"
     }
   }
 }
