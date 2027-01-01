@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0",
-  "notes": "- The new Scan page finds an item, batch, drawer or purchase from a scan. Without a scanner, type the code and press Enter: everything works the same way.\n- Scan to Receive: add a package with its tracking number. When it arrives, scan its label and then what is in it. Nothing enters your stock until you press Receive, and scanning the package again adds nothing.\n- One package can hold several purchases, and one purchase can come in several packages.\n- Note what is damaged, missing or wrong while you receive. The Dashboard reminds you until it is solved.\n- Link the barcode on a product you buy to its item, and say how much one scan stands for, such as a bag of 100.\n- Choose what a scan does: look up, receive, use, adjust or transfer. Scan a location to say where.\n- A scan never fills a field or presses a button by accident.\n- \"Test the scanner\" shows a code to scan and says what to change if something is wrong.\n- Not tested with a real scanner yet.",
-  "pub_date": "2027-01-01T05:22:24.869Z",
-  "commit": "3e526ed30f9d5ce3ac32dc68948487e1ffed661a",
+  "version": "0.8.0",
+  "notes": "- Record prints from a sliced Bambu Studio file. On Production, press \"From a sliced file\": the app fills in the time, filament, parts and printer for each plate. You can change everything before you save.\n- Prints can be finished, partly good, failed or canceled. For a stopped print, type the layer or percent, and the app estimates the time and filament used so far.\n- Record which part of the filament was waste, and whether you weighed it or it is an estimate.\n- One print can hold several kinds of parts. Each gets its fair share of the cost.\n- Link a print to a product or a build. The build then uses the print's filament and does not take it from stock a second time.\n- The app tells you when you already recorded a plate, and asks if you printed it again.\n- \"Correct it\" replaces a wrong print in one step.\n- Recording by hand works as before, with the same choices.\n- No connection to your printer or a Bambu account. The app only reads the file you choose.",
+  "pub_date": "2027-01-01T07:02:07.363Z",
+  "commit": "9f369e8d22f6395bd406831e5192da15cdac06ed",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkw0TEloODNlSG5OOEpjUlkyVkdFdnNvWXRSY1YwNUc2b1hWQ21TNEtpVWMvMFF3dE9TQU93Z2R2ajl0RnJmaUdEcFk3UkFQd3pYcjBqdjd4WndXNmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzgwOTQ0CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjAKR3dnNlhQWmJ5Ky9zRkVTNHZTYzcvanQxckdwR0NxVnJGZ0pldUZDUEsvdjZWQVFjWU81aE5FckNrTTRWdTdmQTVEU0NORmxHdElQNDc2VnpycTR4Q2c9PQo=",
-      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.7.0/3D-Print-Manager_0.7.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkNjRDE2T1R2NFk5bDBVZnhnV1psRTRyd3VBSGcxMnFDNWhkaGoyZUtYMXBNa290R1h5M3llRHJuVyt1MXgrTmM4MTFxaHVqdzY0ZER0RG52YWpOQ2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg2OTI3CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44LjAKYW0wWlh2T01HdG9IWEJZeGM5Z3k1M0tSbnovU09VK3VvaFhyZnVyd0Jxak9XdHRNSlUxUUwwSFRzRWZudSszRXhUcERFeTNZWENWaHI0Y0x1K0pyQnc9PQo=",
+      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.8.0/3D-Print-Manager_0.8.0_x64-setup.exe"
     }
   }
 }
