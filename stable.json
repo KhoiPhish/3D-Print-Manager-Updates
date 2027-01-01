@@ -1,12 +1,12 @@
 {
-  "version": "0.9.0",
-  "notes": "- Sell from the new Sales page: at a fair, by message or anywhere else. No Etsy or other account is needed.\n- An order holds its items in your stock. They leave it when you press \"Send items\", once.\n- If something is missing, the order says so and leads to building, printing or buying it. What you build for an order is held for it.\n- Record payments, refunds, selling fees and things that came back, into stock or not.\n- Create PDF invoices with your own logo, color and text. Fill in Sales, Business details first.\n- See the real profit of each order and month, from what the items really cost you. Sales tax is kept apart.\n- Customers are remembered with their address for the next order.\n- In the inventory list, click a category to change it, or press the new edit button. The buttons say at once what they do.\n- Everything you already have stays as it is. A backup is made before the update.",
-  "pub_date": "2027-01-01T08:41:08.949Z",
-  "commit": "218f4d2120d1962af842d3b8455a3f61972863bf",
+  "version": "0.11.0",
+  "notes": "- Etsy stays optional and off. Nothing changes for you unless you connect a shop in Settings. Direct sales, invoices and everything else work without it.\n- New for a connected shop: choose in Settings how orders come in. By default you review and add each one. If you prefer, clear orders are added automatically.\n- Clear means paid, and every item is a product the app knows for sure. Stock is held for them. Anything unsure waits for you. Nothing is ever sent or taken out of stock automatically.\n- A refund on Etsy is now only shown, and recorded when you click. The same was already true for shipments and cancellations.\n- The Etsy page shows gross sales, discounts, shipping, refunds, fees and net proceeds separately, with sales tax kept apart.\n- Connecting, orders, fees and refunds were tested with a made-up shop only. No real Etsy shop has been tried.\n- Everything you already have stays as it is. A backup is made before the update.",
+  "pub_date": "2027-01-01T11:47:11.013Z",
+  "commit": "926cab210b84e5a68d08e16fbd99416f576886e1",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkhHMzJyaVZ6dGV1c3ZneU41NjhmS0FZa01uV1V6c2ZKRGY5VEQxemwvYTJNY2Q4QnZha1lLWnN2Wmcvd0ZIVTdKOHoyYUZCc0JydXFaWGxkK3pwZkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkyODY4CWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjAKYnkvcnYwZWxjcmk1bmg5ZkxzanRlQ0EyU01RYzNlL20waGM0eStOMGNSQXY3b1NmOTdJMTlGbUQyNHRYWW11ZERWWm9jSUtvT0xVQ0hCRHM5T2xGQkE9PQo=",
-      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.9.0/3D-Print-Manager_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYUIxUGs3QlhoTkY3VzE3ZytuYUZQN0tNeFZQK1duT0E3MHFoT0ZHRHVvcWNMZDR5aFJFOFFkeEwvdUdMYW0rN1RGMmhJcUtMMXREWUFrejY4Z0JFdVR1MktnRUI0K3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA0MDMwCWZpbGU6M0QtUHJpbnQtTWFuYWdlcl8wLjExLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuMApQQWg0VEg4enJ4MjlUaW1SNEZPM3UyS1dqVWlZQ2JRRXU4clhHK1ZTdncvdFErbnZ3czJwcTA2bUc4d3drUWEzd2MxVkNTUkRUakVGaGY4eTloV1lBQT09Cg==",
+      "url": "https://github.com/KhoiPhish/3D-Print-Manager-Updates/releases/download/v0.11.0/3D-Print-Manager_0.11.0_x64-setup.exe"
     }
   }
 }
